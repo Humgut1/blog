@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.summary | default: site.description | escape }}">
+<meta property="og:title" content="{{ page.title | default: site.title }}">
+<meta property="og:description" content="{{ page.summary | default: site.description | escape }}">
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+<header><a href="{{ '/' | relative_url }}">{{ site.title }}</a></header>
+<main>{{ content }}</main>
+<footer>라이엇 게임즈가 만들거나 보증한 글이 아닙니다. League of Legends와 게임 그림의 권리는 Riot Games, Inc.에 있습니다.</footer>
+</body>
+</html>

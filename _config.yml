@@ -1,0 +1,9 @@
+title: 정글 동선 연구 노트
+description: 리그 오브 레전드 정글 동선을 머신러닝으로 풀어 보는 기록
+lang: ko
+timezone: Asia/Seoul
+url: https://humgut1.github.io
+baseurl: /blog
+permalink: /:title/
+markdown: kramdown
+exclude: [README.md]
