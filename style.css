@@ -2,14 +2,13 @@
 @media(prefers-color-scheme:dark){:root{--bg:#15191c;--fg:#e4e8ea;--sub:#9aa5ad;--line:#333b41;--head:#1f262a;--link:#7ccf9f}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.8 "Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
-header,main,footer{max-width:720px;margin:0 auto;padding:0 20px}
+header,main{max-width:720px;margin:0 auto;padding:0 20px}
 header{padding-top:24px}header a{color:var(--sub);text-decoration:none;font-weight:700}
 main{padding-bottom:80px}
 a{color:var(--link)}
 h1{font-size:1.75em;line-height:1.35;margin:40px 0 8px}
 h2{font-size:1.35em;line-height:1.4;margin:56px 0 12px}
 h3{font-size:1.1em;margin:36px 0 8px}
-footer{padding-bottom:40px;color:var(--sub);font-size:.8em}
 .date{color:var(--sub);font-size:.9em}
 table{display:block;overflow-x:auto;border-collapse:collapse;margin:24px 0;font-size:.92em;line-height:1.5;word-break:keep-all;overflow-wrap:normal}
 th,td{border-bottom:1px solid var(--line);padding:8px 14px;text-align:left}
